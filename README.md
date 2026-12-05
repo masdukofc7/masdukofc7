@@ -1,52 +1,142 @@
-![cover](</Banner github.png>)
+<p align="center">
+  <img src="./Banner github.png" alt="Sadikul Masduk" width="100%" />
+</p>
 
-<h1 align="center">Hi 👋, I'm Masduk</h1>
-<h3 align="center">Full-Stack Developer • UI/UX Designer • Creative Problem Solver</h3>
+<h1 align="center">Hi, I'm Masduk</h1>
+<h3 align="center">Founder & full-stack builder · Distrofy Enterprises</h3>
 
----
+<p align="center">
+  I design and ship production software for creators and small businesses — music distribution, commerce, inventory, payments, and AI sales tooling — with clean UX and systems that hold up under real ops.
+</p>
 
-## 💫 About Me
-
-- 🔭 I’m currently focusing on **clean, scalable full-stack web applications**
-- 🌱 I’m currently learning **Next.js** & improving **UI/UX workflows**
-- 🤝 I’m looking for help with **design systems & component architecture**
-- 👯 I’m open to **collaborating on innovative full-stack & open-source projects**
-- 💬 Ask me about **UI/UX, MERN Stack, Full Stack Development**
-- ⚡ Fun fact: I enjoy turning **complex user needs into simple & intuitive interfaces**
-
----
-
-## 🌐 Connect With Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://masduk.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/masdukofc7/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info.masduk@gmail.com)
+<p align="center">
+  <a href="https://distrofyent.com"><img src="https://img.shields.io/badge/Distrofy_Enterprises-111111?style=for-the-badge" alt="Distrofy Enterprises" /></a>
+  <a href="https://distrofy.org"><img src="https://img.shields.io/badge/Distrofy-0A66C2?style=for-the-badge" alt="Distrofy" /></a>
+  <a href="https://masduk.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/masdukofc7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:masduk@distrofy.org"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-## 💻 Tech Stack
+## About
 
-### Frontend & Animation
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/next.js-black?style=for-the-badge&logo=next.js)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/framer--motion-black?style=for-the-badge&logo=framer&logoColor=blue)
+- Founder & CEO of **Distrofy Enterprises** — one team behind Distrofy, Vela, Ambershelf, Distrofy Pay, and MasdukTech
+- Building end-to-end: product design, Next.js / NestJS apps, PostgreSQL backends, workers, payments, and design systems
+- Strong focus on **rights-safe music ops**, **Bangladesh commerce**, and **AI that sits on real business data**
+- Open to collaborating on full-stack products, creator tooling, and useful open-source
+- Based in **Jashore, Bangladesh**
+
+---
+
+## Distrofy Enterprises — products
+
+| Product | What it is |
+| --- | --- |
+| **[Distrofy](https://distrofy.org)** | Music distribution for artists & labels — release QC, store delivery (Amuse / LabelGrid automation), royalties, wallets, subscriptions, KYC, MCP / ChatGPT agent tools |
+| **[Royalty Analytics](https://github.com/masdukofc7/royalty-analytics)** | Statement-level royalty analytics — streaming CSV/XLSX ingest, payout-rate comparison, DSP / territory breakdowns |
+| **[Vela](https://vela.bd)** | COD-first e-commerce for Bangladesh — storefront, checkout, accounts, admin (Better Auth + Prisma) |
+| **Ambershelf** | API-first inventory, invoicing & POS for wholesale / retail (NestJS + Next.js monorepo) |
+| **Distrofy Pay** | Internal payment manager for Enterprises apps — bKash, Nagad, Rocket, Upay & cards via EPS |
+| **[Distrofy Enterprises](https://distrofyent.com)** | Company site for the portfolio (Next.js + GSAP) |
+
+---
+
+## Also shipping
+
+| Project | What it is |
+| --- | --- |
+| **Inqavo** | Self-hosted multi-tenant AI sales & customer engagement — website chat, WhatsApp / Messenger / Instagram, OpenRouter agent, Vela commerce adapter |
+| **Audio studio** | Demucs stem separation + REAPER / Ozone mastering pipeline for poetry & recitation releases |
+| **ZipSence** | News / media platform — TipTap editor, Firebase auth, approval workflow, admin dashboard |
+| **MasdukTech** | Services brand — web & product engineering, design, and creator digital ops (Sentinel for copyright / DMCA support) |
+
+---
+
+## Focus right now
+
+- Scaling **Distrofy** as the flagship: cleaner release ops, clearer royalties, stronger trust & safety
+- Growing **Vela** and **Ambershelf** on the shared Enterprises stack (including **Distrofy Pay**)
+- Building **Inqavo** as AI sales / engagement infrastructure tied to real commerce data
+- Tightening **design systems & component architecture** across the portfolio
+
+---
+
+## Tech stack
+
+### Languages
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Frontend & UI
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Radix_UI](https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white)
+![Framer_Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
-![Three.js](https://img.shields.io/badge/three.js-black?style=for-the-badge&logo=three.js&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 
-### Backend & CMS
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![WordPress](https://img.shields.io/badge/wordpress-%23117AC9.svg?style=for-the-badge&logo=wordpress&logoColor=white)
+### Backend & APIs
 
-### Database & BaaS
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-C43A3A?style=for-the-badge&logo=redis&logoColor=white)
+![pg-boss](https://img.shields.io/badge/pg--boss-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Design & Tools
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+### Data & auth
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Better_Auth](https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=auth0&logoColor=white)
+
+### AI, audio & agents
+
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=openai&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Demucs](https://img.shields.io/badge/Demucs-111111?style=for-the-badge&logo=meta&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6366F1?style=for-the-badge&logo=openai&logoColor=white)
+
+### Infra, tooling & design
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Bunny](https://img.shields.io/badge/Bunny_CDN-FF6600?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+---
+
+## Connect
+
+| | |
+| --- | --- |
+| Enterprises | [distrofyent.com](https://distrofyent.com) |
+| Distrofy | [distrofy.org](https://distrofy.org) · [app.distrofy.org](https://app.distrofy.org) |
+| Portfolio | [masduk.com](https://masduk.com) |
+| LinkedIn | [linkedin.com/in/masdukofc7](https://www.linkedin.com/in/masdukofc7/) |
+| Email | [masduk@distrofy.org](mailto:masduk@distrofy.org) |
+
+---
+
+<p align="center">
+  <i>One stack for creators and small businesses — music, commerce, inventory, payments, and AI that talks to real ops.</i>
+</p>
