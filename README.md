@@ -1,3 +1,10 @@
+<!--
+  GitHub profile README
+  Paste into: https://github.com/<your-username>/<your-username>
+  Put the banner image in the same repo root as this file.
+  Sourced from live work under D:\Projects (Dec 2026).
+-->
+
 <p align="center">
   <img src="./banner.png" alt="Sadikul Masduk" width="100%" />
 </p>
@@ -34,7 +41,7 @@
 | Product | What it is |
 | --- | --- |
 | **[Distrofy](https://distrofy.org)** | Music distribution for artists & labels — release QC, store delivery (Amuse / LabelGrid automation), royalties, wallets, subscriptions, KYC, MCP / ChatGPT agent tools |
-| **[Royalty Analytics](https://github.com/masdukofc7/royalty-analytics)** | Statement-level royalty analytics — streaming CSV/XLSX ingest, payout-rate comparison, DSP / territory breakdowns |
+| **Royalty Analytics** | Statement-level royalty analytics — streaming CSV/XLSX ingest, payout-rate comparison, DSP / territory breakdowns *(private)* |
 | **[Vela](https://vela.bd)** | COD-first e-commerce for Bangladesh — storefront, checkout, accounts, admin (Better Auth + Prisma) |
 | **Ambershelf** | API-first inventory, invoicing & POS for wholesale / retail (NestJS + Next.js monorepo) |
 | **Distrofy Pay** | Internal payment manager for Enterprises apps — bKash, Nagad, Rocket, Upay & cards via EPS |
