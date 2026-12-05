@@ -134,15 +134,14 @@
 
 ## GitHub analytics
 
-<!-- Official github-readme-stats.vercel.app is paused (503); using working mirrors. -->
+<!--
+  Most product work is in private repos, so public "stats / top-langs" cards
+  only see the profile README (~11 commits, no languages) and look wrong.
+  Streak uses the contribution calendar (includes private when enabled).
+-->
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-plus.vercel.app/api?username=masdukofc7&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Masduk's GitHub stats" />
-  <img height="165" src="https://github-readme-stats-plus.vercel.app/api/top-langs/?username=masdukofc7&layout=compact&theme=transparent&hide_border=true&langs_count=8&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=masdukofc7&theme=transparent&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=masdukofc7&theme=transparent&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak" />
 </p>
 
 ---
