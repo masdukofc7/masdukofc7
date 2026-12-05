@@ -134,13 +134,15 @@
 
 ## GitHub analytics
 
+<!-- Official github-readme-stats.vercel.app is paused (503); using working mirrors. -->
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=masdukofc7&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Masduk's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=masdukofc7&layout=compact&theme=transparent&hide_border=true&count_private=true&langs_count=8&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats-plus.vercel.app/api?username=masdukofc7&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Masduk's GitHub stats" />
+  <img height="165" src="https://github-readme-stats-plus.vercel.app/api/top-langs/?username=masdukofc7&layout=compact&theme=transparent&hide_border=true&langs_count=8&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=masdukofc7&bg_color=00000000&color=58A6FF&line=58A6FF&point=C9D1D9&area=true&hide_border=true" alt="Contribution activity graph" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=masdukofc7&theme=transparent&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak" />
 </p>
 
 ---
